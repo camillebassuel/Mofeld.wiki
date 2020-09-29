@@ -2,8 +2,8 @@
 
 ## Setup
 Pre-Requisites
-    an installed qt 4.7 4.8 qt Framework https://doc.qt.io/archives/qt-4.8/
-    qmake in the $PATH (or localize qmake)
+1. an installed qt 4.7 4.8 qt Framework
+*     qmake in the $PATH (or localize qmake)
 
 ## installation 
   git clone https://github.com/camillebassuel/Mofeld
