@@ -2,20 +2,19 @@
 
 ## Setup
 Pre-Requisites
-    an installed qt 4.7 4.8 qt Framework : https://doc.qt.io/archives/qt-4.8/, with qmake in the $PATH
-    porting to 5.x should be easy, 6.x even more :)
-    git clone https://github.com/thestk/rtmidi
+    an installed qt 4.7 4.8 qt Framework https://doc.qt.io/archives/qt-4.8/
+    qmake in the $PATH (or localize qmake)
+
 ## installation 
- git clone https://github.com/camillebassuel/Mofeld
+  git clone https://github.com/camillebassuel/Mofeld
   cd Mofeld  
+  git clone https://github.com/thestk/rtmidi
   qmake  MOFELD.pro
 
 ## running
   execute the program (binary or .exe) with a bofeld plugged via USB
 
 ## screenshots
-
-
 
 ![wave table editor](https://github.com/camillebassuel/Mofeld/blob/master/Screenshot%20mofeld%20wavetable.png)
 ![instrument editor - oscillators](https://github.com/camillebassuel/Mofeld/blob/master/Screenshot%20mofeld.png)
