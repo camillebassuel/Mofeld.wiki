@@ -3,16 +3,16 @@
 ## Setup
 Pre-Requisites
 1. an installed qt 4.7 4.8 qt Framework
-*     qmake in the $PATH (or localize qmake)
+2. **qmake **in the $PATH (or localize qmake)
 
 ## installation 
-  git clone https://github.com/camillebassuel/Mofeld
-  cd Mofeld  
-  git clone https://github.com/thestk/rtmidi
-  qmake  MOFELD.pro
+* git clone https://github.com/camillebassuel/Mofeld
+* cd Mofeld  
+* git clone https://github.com/thestk/rtmidi
+* qmake  MOFELD.pro
 
 ## running
-  execute the program (binary or .exe) with a bofeld plugged via USB
+execute the program (binary or .exe) with a bofeld plugged via USB
 
 ## screenshots
 
